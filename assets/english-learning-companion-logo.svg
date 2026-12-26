@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">English Learning Companion</title>
+  <desc id="desc">A coral and charcoal E monogram inside a rounded square.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8b68"/>
+      <stop offset="1" stop-color="#f4512a"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="144" height="144" rx="38" fill="#171615"/>
+  <path d="M48 42h66v18H68v13h40v17H68v13h46v18H48z" fill="url(#g)"/>
+  <circle cx="119" cy="42" r="8" fill="#fff" opacity=".92"/>
+</svg>

@@ -1,22 +1,19 @@
-# Publish ABIR's portfolio for free with GitHub Pages
+# Update ABIR’s existing GitHub Pages portfolio
 
-This is a static HTML/CSS/JavaScript website, so it can be hosted on GitHub Pages at no cost using a **public** repository on GitHub Free.
+This is a static HTML/CSS/JavaScript site. The existing live address is:
 
-## One-time setup
+`https://obaabir.github.io/ABIR-Protfolio/`
+
+## Upload the updated project
 1. Sign in to GitHub as `obaabir`.
-2. Create a **new public repository** named exactly `obaabir.github.io`.
-3. Upload the **contents** of this `abir-portfolio` folder to the repository root. `index.html`, `styles.css`, `script.js`, and the `assets` folder must be at the top level (do not upload only the outer folder as a nested folder).
-4. In that repository, open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch **main** and folder **/(root)**, then save.
-7. After GitHub finishes publishing, open `https://obaabir.github.io` and share that URL.
+2. Open the existing repository: `https://github.com/obaabir/ABIR-Protfolio`.
+3. Extract this ZIP and open the `ABIR-Protfolio-main` folder.
+4. Upload the folder’s **contents** to the repository root, replacing the matching website files (`index.html`, `styles.css`, `script.js`, `README.md`, `PUBLISH.md`) and adding/updating the `assets` folder. Keep any unrelated repository files that are not part of this website.
+5. Commit the changes to the same branch currently used by GitHub Pages.
 
-## How future edits update the same public website
-- Edit the files in the GitHub repository, or edit them locally and upload/push the changes to the `main` branch.
-- GitHub Pages republishes the site from that same branch. Anyone using `https://obaabir.github.io` will see the updated version after deployment completes; no new share link is needed.
-- Publishing can take several minutes after a change. Refresh the page if an older cached version is showing.
+## Keep the existing live URL
+- Do not rename the repository.
+- Do not change the existing GitHub Pages source/branch/folder settings when they are already publishing the current website correctly.
+- After GitHub Pages finishes deploying, check `https://obaabir.github.io/ABIR-Protfolio/`. It should remain the same URL.
 
-## Important
-- GitHub Pages websites are public. Do not upload passwords, private keys, private documents, or other confidential information.
-- The public repo is required for GitHub Free Pages. There is no need to buy a domain; the `github.io` address is included.
-- This bundle is ready to publish, but it has **not** been uploaded or published to your GitHub account. You must complete the repository and Pages steps above, or connect GitHub so publishing can be done with your permission.
+This ZIP has been prepared locally; it has **not** been pushed to GitHub from this workspace.

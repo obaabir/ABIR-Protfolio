@@ -1,6 +1,6 @@
 # ABIR — Personal Portfolio
 
-A responsive, light-first portfolio built with HTML, CSS, and JavaScript.
+A responsive, portrait-led portfolio built with HTML, CSS, and vanilla JavaScript. The visual system uses a warm editorial palette, restrained glassmorphism, and reduced-motion-aware interactions.
 
 ## Run locally
 Open `index.html` in a browser. Or run `python -m http.server 8000` in this folder and open `http://localhost:8000`.
@@ -12,12 +12,12 @@ Open `index.html` in a browser. Or run `python -m http.server 8000` in this fold
 - Space Learning Simulator — https://github.com/obaabir/space-learning-simulator
 
 ## Free hosting
-See [PUBLISH.md](PUBLISH.md) for the GitHub Pages setup. For the direct personal site URL `https://obaabir.github.io`, the GitHub repository must be named `obaabir.github.io` and be public on GitHub Free.
+See [PUBLISH.md](PUBLISH.md) for updating the existing GitHub Pages site at `https://obaabir.github.io/ABIR-Protfolio/`.
 
 ## Before publishing
-- Replace the hero portrait placeholder with your own photo if you want a real portrait.
-- Replace `hello@example.com` in `index.html` with your preferred contact email.
+- The hero uses `assets/abir-portrait.webp`; replace this file to update the profile portrait (keep the same filename or update the image path in `index.html`).
+- The contact CTA currently links to the GitHub profile because no email address was supplied. Add a preferred email to `index.html` if you want an email contact link.
 - Add a LinkedIn URL when you provide your exact profile address.
 - Confirm research publication metadata before adding venue, authors, DOI, or acceptance details.
 
-The supplied English Learning Companion app mark is in `assets/english-learning-companion-logo.svg` and is displayed on that project's card. No other section's content or design has been intentionally changed.
+The English Learning Companion app mark is included at `assets/english-learning-companion-logo.svg` so the project card does not reference a missing asset. Existing project links, research details, skills, and journey content are retained.
